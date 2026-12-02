@@ -11,8 +11,8 @@ public final class SimulatedTravelProvider implements TravelProvider {
     public static final long DEFAULT_MAX_DELAY_MS = 800;
     public static final double DEFAULT_FAILURE_PROBABILITY = 0.15;
 
-    private static final long MIN_PRICE_CENTS = 5_000;      // 50.00 USD
-    private static final long MAX_PRICE_CENTS = 250_000;    // 2500.00 USD
+    private static final long MIN_PRICE_CENTS = 5_000;
+    private static final long MAX_PRICE_CENTS = 250_000;
 
     private final String name;
     private final long minDelayMs;
