@@ -1,0 +1,1 @@
+rootProject.name = "java-lab4-vthreads"
